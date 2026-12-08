@@ -1,4 +1,4 @@
-,season,yr,mnth,holiday,weekday,workingday,weathersit,temperature_fahrenheit,feeling_temperature_fahrenheit,hum,windspeed,casual,registered,cnt,date
+,season,yr,mnth,holiday,weekday,workingday,weathersit,temp_f,feel_temp_f,hum,windspeed,casual,registered,cnt,date
 0,Spring,2011,1,0,Saturday,0,2,0.344167,64.72625,0.805833,10.749882,331,654,985,2011-01-01
 1,Spring,2011,1,0,Sunday,0,2,0.363478,63.836510000000004,0.696087,16.652113,131,670,801,2011-01-02
 2,Spring,2011,1,0,Monday,1,1,0.196364,49.04645,0.437273,16.636703,120,1229,1349,2011-01-03
